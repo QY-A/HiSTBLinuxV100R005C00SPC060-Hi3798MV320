@@ -1,0 +1,39 @@
+# 大二进制 / 固件产物（超 GitHub 单文件 100MB 限制或体积过大）
+*.ext4
+*.bin
+*.uImage
+*.tar.gz
+*.part
+*.zip
+*.exe
+*.dll
+*.msi
+
+# 运行时产物
+*.log
+*.tmp/
+.tmp/
+*.pyc
+__pycache__/
+
+# 本地密钥 / 凭证（绝不外传）
+id_ed25519*
+id_rsa*
+*.pub
+authorized_keys
+.git-credentials
+*_pw.txt
+askpass*.cmd
+
+# SDK 展开源码树（原始 tar 不入库，仅保留关键 config/dts）
+kbuild/
+src/
+out/
+rootfs-dir/
+board/chip.jpg
+board/chip_annotated.png
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+*.swp
