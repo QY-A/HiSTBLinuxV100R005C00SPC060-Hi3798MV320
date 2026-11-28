@@ -1,0 +1,20 @@
+# 真实配置（含密码/密钥/token），绝不提交
+config/config
+*.secret
+
+# 运行产物
+*.log
+*.last
+*.pid
+daily_mail.html
+
+# 登录态 / cookie / token
+*cookie*.json
+*token*.txt
+*_cookies.json
+storage-state.json
+
+# 大二进制
+*.tar.gz
+*.img
+*.bin

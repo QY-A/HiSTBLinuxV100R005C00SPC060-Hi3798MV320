@@ -1,0 +1,26 @@
+# 复制为 config/config 并填入你自己的值（config/config 已被 .gitignore 忽略，不会误提交）
+# 所有脚本统一 source 这个文件读取配置。
+
+# ===== 机顶盒（盒子）自身网络 =====
+# 盒子在路由器下的静态 IP / 网段 / 网关 / DNS
+BOX_IP="192.168.1.50"
+BOX_PREFIX="24"
+BOX_GW="192.168.1.1"
+BOX_DNS1="192.168.1.1"
+BOX_DNS2="114.114.114.114"
+BOX_DNS3="8.8.8.8"
+BOX_HOSTNAME="tvbox"
+
+# ===== 邮件通知（QQ 邮箱 SMTP）=====
+# 在 QQ 邮箱「设置-账户」开启 SMTP 后拿到「授权码」（不是登录密码）
+MAIL_USER="your_account@qq.com"
+MAIL_PASS="your_smtp_auth_code"
+MAIL_TO="your_account@qq.com"
+
+# ===== 云端执行节点 InstaBox（用来跑抖音/签到等需要干净公网IP的任务）=====
+# https://instabox.sh 注册后拿 API Key 和机器 ID
+INSTABOX_API_KEY="ibk_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+INSTABOX_MACHINE="m_xxxxxxxxxxxxxxxxxxxxxxxx"
+
+# ===== 每日任务触发时间（24h，盒子本地时区）=====
+RUN_AT="23:40"
